@@ -2,8 +2,7 @@
 
 ## Établissement délivrant le diplôme
 
-_À compléter : université / composante._
-
+Conservatoire National des Arts et des Métiers
 ## Objectifs de la formation
 
 _À compléter : description des objectifs pédagogiques et professionnels de la
